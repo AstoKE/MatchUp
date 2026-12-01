@@ -39,11 +39,11 @@
     "@eslint/js": "^9.39.0",
     "eslint": "~9.39.5",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1",
     "source-map-explorer": "^2.5.3",
-    "supabase": "^3.0.0",
+    "supabase": "^3.4.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.74.0"
   }
 }

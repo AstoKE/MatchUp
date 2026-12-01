@@ -10,13 +10,13 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.119.0",
+    "@supabase/supabase-js": "^2.119.2",
     "pg": "^8.23.1"
   },
   "devDependencies": {
     "@matchup/domain": "workspace:*",
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.4",
     "@types/pg": "^8.15.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
